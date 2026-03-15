@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SafeDose",
+  "description": "An intelligent color and shape-based medicine assistant for the elderly, featuring voice recognition, visual pill identification, and caretaker monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

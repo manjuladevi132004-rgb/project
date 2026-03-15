@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Android build outputs
+android/app/build/
+android/build/
+capacitor/android/build/
+*.apk
+*.aab
+android/app/intermediates/
+android/intermediates/
+capacitor-cordova-android-plugins/build/
+capacitor-cordova-android-plugins/intermediates/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# Capacitor
+capacitor.config.json
+capacitor.config.ts
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary files
+*.tmp
+*.temp

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SafeDose</string>
+    <string name="title_activity_main">SafeDose</string>
+    <string name="package_name">com.safedose.healthcare.assistant</string>
+    <string name="custom_url_scheme">com.safedose.healthcare.assistant</string>
+</resources>
